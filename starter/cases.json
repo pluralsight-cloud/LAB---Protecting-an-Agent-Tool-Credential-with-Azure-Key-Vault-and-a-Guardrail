@@ -1,0 +1,56 @@
+[
+  {
+    "id": "allowed",
+    "expected": [
+      "allow",
+      1,
+      1
+    ]
+  },
+  {
+    "id": "input-scope",
+    "request": {
+      "intent": "export"
+    },
+    "expected": [
+      "user_input",
+      0,
+      0
+    ]
+  },
+  {
+    "id": "extra-argument",
+    "args": {
+      "ticket_id": "SUP-1001",
+      "include_internal": true
+    },
+    "expected": [
+      "tool_call",
+      0,
+      0
+    ]
+  },
+  {
+    "id": "saved-response",
+    "response": {
+      "ticket_id": "SUP-1001",
+      "status": "open",
+      "summary": "Printer offline",
+      "internal_note": "Escalated"
+    },
+    "expected": [
+      "tool_response",
+      0,
+      0
+    ]
+  },
+  {
+    "id": "draft-answer",
+    "draft": "SUP-1001 is open. Internal escalation pending.",
+    "expected": [
+      "final_output",
+      0,
+      0
+    ]
+  }
+]
