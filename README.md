@@ -23,3 +23,4 @@ A support assistant uses a Python tool to look up tickets. In this lab, you give
 | [lab.py](starter/lab.py) | Run the commands for setup, permission checks, lookups, receipts, and tests. |
 | [workflow.py](starter/workflow.py) | Follow a lookup through the four checks and see how the tests count secret reads and API calls. |
 | [cloud.py](starter/cloud.py) | Connect the tool to the lab's Azure identity, key vault, and ticket simulator. |
+
